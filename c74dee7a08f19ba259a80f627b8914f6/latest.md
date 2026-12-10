@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-09 选题简报
+# 狗哥数码先锋 · 2026-12-10 选题简报
 
-## 1. Apple releases iOS 27.3 RC for iPhone
+## 1. 15000mAh！续航最强手机，即将登场
 
-热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
+热点首发 / 系统续航 · 无聊搞机 · 阅读 5,949 · 同号中位数的 3.66 倍
 
-核心看点　Apple has released the first iOS 27.3 release candidate for iPhone. The update brings a redesigned Health app, expanded Siri AI capabilities, ne…
+核心看点　荣耀现在已经在手机大电池的道路上一路狂奔，根本停不下来了。
 
-[原始链接](<https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485376&idx=3&sn=4a4a83ddfda33fb0de906b31e94141df>)
 
-## 2. Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more
+## 2. 期待已久的微信新版本来了，iPhone Duo那条显眼的侧边大黑边终于消失。展开大屏后界面铺满屏幕，分栏布局看着舒服很多，底部标签改为侧边竖排，还跟上了液态玻璃的设计风格。 之前不少人吐槽折叠屏适配拉胯，这次更新补齐了这块短板。大屏聊天、刷朋友圈体验提升明显。手里有 iPhone Duo 的朋友，直接去 App Store 更新，感受完整大屏效果。
 
-常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 果粉之家 · 阅读 18,001 · 同号中位数的 6.23 倍
 
-核心看点　Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard a…
+核心看点　期待已久的微信新版本来了，iPhone Duo那条显眼的侧边大黑边终于消失。展开大屏后界面铺满屏幕，分栏布局看着舒服很多，底部标签改为侧边竖排，还跟上了液态玻璃的设计风格。 之前不少人吐槽折叠屏适配拉胯，这次更新补齐了这块短板。大屏聊天、刷朋友圈体验提升明显。手里有 iPhone Duo 的朋友，直接去 App Store 更新，感受完整大屏效果。
 
-[原始链接](<https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=Mzk1NzUwNjQ4MQ%3D%3D&mid=2247693862&idx=1&sn=ca30ac5b0674ee23b82caffbde172576>)
 
-## 3. iOS 27 makes a great change to Apple Pay on iPhone
+## 3. 小米19 Pro Max外观大变，米粉都沸腾了
 
-微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
+微功能拆解 / 安卓对比 · 无聊搞机 · 阅读 20,001 · 同号中位数的 12.30 倍
 
-核心看点　Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment…
+核心看点　自从小米手机开始搭载背屏之后，已经引起了不少其他厂商的效仿。不得不说，小米手机在工业设计能力上，还是有点说法的。
 
-[原始链接](<https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485376&idx=1&sn=dbe840db1e90069828ac9011affc07c1>)
 
-## 4. Apple launches new way to buy iPhone with ‘Managed Financing’
+## 4. iOS 27.3 更新，这功能终于来了
 
-热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
+热点首发 / 系统续航 · 果粉俱乐部 · 阅读 18,001 · 同号中位数的 24.46 倍
 
-核心看点　Today Apple revealed that it’s rolling out a new way to buy an iPhone in some countries and regions via ‘Managed Financing.’ Here’s how it works…
+核心看点　iOS 27.3 更新，这功能终于来了
 
-[原始链接](<https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776073&idx=1&sn=2a86ccd2c6afbaa684b753240431242f>)
 
-## 5. Apple supplier Micron confirms it's not making mobile NAND storage anymore
+## 5. 苹果正式官宣：12月10日，全面降价
 
-常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 无聊搞机 · 阅读 11,001 · 同号中位数的 6.77 倍
 
-核心看点　Micron is getting out of phone storage and focusing just on supplying NAND for data centers. It's a move that's taken a year and only adds press…
+核心看点　双十一活动过去还没几天，现在又迎来双十二了。不少小伙伴错了之前的双十一，这次双十二就千万别再错过了，因为苹果旗下的产品已经开始优惠促销了。
 
-[原始链接](<https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485441&idx=2&sn=6d21572b42faaa21fc697eb04f4921da>)
 
-## 6. 三星再投广告，嘲讽苹果 iPhone Duo“内屏出线”
+## 6. 苹果 iOS 27.3 全新相册体验
 
-微功能拆解 / 安卓对比 · IT之家 · 阅读量未提供 · 倍率暂无
+微功能拆解 / 安卓对比 · iOS27之家 · 阅读 34,001 · 同号中位数的 3.09 倍
 
-核心看点　IT之家 12 月 9 日消息，据科技媒体 Android Headlines 今天报道，三星在印尼市场投放了一段宣传视频，暗中嘲讽苹果 iPhone Duo 折叠手机的内屏故障。 IT之家了解到，视频中 Galaxy Z Fold 8 和 iPhone Duo 并排放在一起，场景看起来…
+核心看点　苹果 iOS 27.3 全新相册体验
 
-[原始链接](<https://www.ithome.com/1/039/533.htm>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzI3MDY0OTI2MA%3D%3D&mid=2247498775&idx=1&sn=78022b15572251f2ce2d2cec1ecda5ca>)
 
-## 7. Amazon launches first price drop on AirPods 5 with Wireless Charging Case
+## 7. 曝iPhone 20 Pro Max突然又反转，无边框再见了
 
-常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 搞机者 · 阅读 23,001 · 同号中位数的 2.80 倍
 
-核心看点　Amazon has issued its first discount on AirPods 5 with a Wireless Charging Case, bringing the price down to $144.99. AirPods Pro 3, which offer…
+核心看点　今年发布的iPhone 18 Pro Max外观没有惊喜，除了灵动岛缩小了点外，其他部分还是延续iPhone
 
-[原始链接](<https://appleinsider.com/articles/26/12/08/amazon-launches-first-price-drop-on-airpods-5-with-wireless-charging-case?utm_source=rss>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzA5MDQ5NDc1OQ%3D%3D&mid=2650907243&idx=1&sn=5f077bfd5abba0b2133fdb0d0dc5e80e>)
 
-## 8. 华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述
+## 8. iOS 27.3准正式版发布，新功能汇总！
 
-热点首发 / 系统续航 · IT之家 · 阅读量未提供 · 倍率暂无
+热点首发 / 系统续航 · 果粉之家 · 阅读 42,001 · 同号中位数的 14.53 倍
 
-核心看点　IT之家 12 月 9 日消息，华为官网服务支持页面回应了“钱包刷卡页看到短剧推荐服务”，称已经取消相关推荐服务。 IT之家注意到，华为阅读 App 今日在鸿蒙端 App Gallery 又发布了 3.1.58.300 (30158300) 版本。该版本首次于 12 月 7 日上线，带来…
+核心看点　iOS 27.3准正式版发布，新功能汇总！
 
-[原始链接](<https://www.ithome.com/1/039/493.htm>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=Mzk1NzUwNjQ4MQ%3D%3D&mid=2247693892&idx=1&sn=d8a299bf6c3ddc5ad0c62200141f4176>)

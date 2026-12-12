@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-11 选题简报
+# 狗哥数码先锋 · 2026-12-12 选题简报
 
-## 1. iOS 27.3 RC 三天体验：续航、信号、发热实测，两款 Pro Max 升级建议出炉
+## 1. iOS 27.3 launches next week: Here are my three favorite new features
 
-热点首发 / 系统续航 · 赛博猫科技 · 阅读 4,828 · 同号中位数的 5.45 倍
+热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　iOS 27.3 RC 三天体验：续航、信号、发热实测，两款 Pro Max 升级建议出炉
+核心看点　iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing.…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484913&idx=1&sn=f1b8e031cd0b54dd969d9f6b2e077229>)
+[原始链接](<https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/>)
 
-## 2. 终于，iPhone 18 Pro 又降价了
+## 2. How to watch Apple TV '12 12 12' on Saturday December 12 for free
 
-常青痛点吐槽 / 选购避坑 · 果粉俱乐部 · 阅读 8,130 · 同号中位数的 10.78 倍
+常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　终于，iPhone 18 Pro 又降价了
+核心看点　Apple TV will make all current episodes of its heist thriller "12 12 12" free for everyone on December 12; here's how you can tune in. Image cre…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776122&idx=1&sn=0dc7eee6bd5fec0d75b042bf7189bf8f>)
+[原始链接](<https://appleinsider.com/articles/26/12/11/how-to-watch-apple-tv-12-12-12-on-saturday-december-12-for-free?utm_source=rss>)
 
-## 3. 华为突然官宣：12月8日，优惠开启
+## 3. iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content
 
-微功能拆解 / 安卓对比 · 无聊搞机 · 阅读 65,001 · 同号中位数的 25.26 倍
+微功能拆解 / 安卓对比 · MacRumors · 阅读量未提供 · 倍率暂无
 
-核心看点　最近有没有计划购买鸿蒙笔记本，或者是折叠PC的小伙伴？如果暂时还没有购买的话，那么这次的机会肯定赶上了。
+核心看点　The iPhone 21 could feature a privacy area that hides information in the Dynamic Island from people viewing the screen at an angle, a new post f…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485376&idx=2&sn=1e147253d8b16306f30733855f2cfab9>)
+[原始链接](<https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/>)
 
-## 4. iPhone手机别再随便放了！屏幕朝上和朝下，区别比你想象的大
+## 4. Original iPhone Duo spot re-released as holiday ad
 
-热点首发 / 系统续航 · 赛博猫科技 · 阅读 5,584 · 同号中位数的 6.30 倍
+热点首发 / 系统续航 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　iPhone手机别再随便放了！屏幕朝上和朝下，区别比你想象的大
+核心看点　Apple has re-released an iPhone Duo ad, celebrating the device as 'a foldable iPhone with the largest iPhone display ever.' This is the same ad…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484888&idx=1&sn=586f1c2895b8721caf50bfb83499f46d>)
+[原始链接](<https://appleinsider.com/articles/26/12/10/original-iphone-duo-spot-re-released-as-holiday-ad?utm_source=rss>)
 
-## 5. 苹果第二波降价官宣：12月14日结束，iPhone18Pro限量5万台
+## 5. How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend
 
-常青痛点吐槽 / 选购避坑 · 搞机者 · 阅读 30,001 · 同号中位数的 4.15 倍
+常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　苹果今年发布的3款新iPhone，分别是iPhone 18 Pro、iPhone 18 Pro Max以及iP
+核心看点　As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzA5MDQ5NDc1OQ%3D%3D&mid=2650907375&idx=1&sn=7cb91e664c0967a2855597e3d4bc10d5>)
+[原始链接](<https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/>)
 
-## 6. 华为突然宣布：12月5日，大折叠5折开售
+## 6. YouTube rolls out new app icons on Android and iPhone, including classic favorites
 
-微功能拆解 / 安卓对比 · 无聊搞机 · 阅读 10万+ · 同号中位数的 38.87 倍
+微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　华为大折叠屏手机，目前已经迭代至了华为Mate X8，目前已经正式开售了。
+核心看点　YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485274&idx=2&sn=49ac13ef4ee605477400b1f714b5c528>)
+[原始链接](<https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/>)
 
-## 7. 苹果官方开启 iPhone 18 Pro 降价促销！
+## 7. 曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增
 
-常青痛点吐槽 / 选购避坑 · 哎咆科技 · 阅读 11,001 · 同号中位数的 1.44 倍
+常青痛点吐槽 / 选购避坑 · IT之家 · 阅读量未提供 · 倍率暂无
 
-核心看点　苹果天猫官方旗舰店开启双12大促，活动覆盖iPhone、iPad、Mac、Apple Watch、AirPods等全线产品。 用户可领取苹果专属惊喜券，部分机型支持叠加国家补贴、以旧换新补贴、分期免息，叠加后最高优惠可观。 以 iPhone 18 Pro 举例，页面显示原价 9999 起…
+核心看点　IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118272&idx=1&sn=bf390ec55b827a9cf398e8cf3c304536>)
+[原始链接](<https://www.ithome.com/1/040/954.htm>)
 
-## 8. iPhone 17 Pro Max戴壳一年，摘下来那一刻才知道，问题出在壳里面
+## 8. Rumored iPhone 21 'Privacy Island' could hide Live Activities and more
 
-热点首发 / 系统续航 · 赛博猫科技 · 阅读 22,001 · 同号中位数的 24.82 倍
+热点首发 / 系统续航 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　iPhone 17 Pro Max戴壳一年，摘下来那一刻才知道，问题出在壳里面
+核心看点　A new leak claims the fall 2027 iPhone 21 it will feature a "Privacy Island" that would hide Live Activities and possibly even iPhone notificati…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484894&idx=1&sn=93ad8070b4ae60dbc1dbe4f5d63d0608>)
+[原始链接](<https://appleinsider.com/articles/26/12/11/rumored-iphone-21-privacy-island-could-hide-live-activities-and-more?utm_source=rss>)

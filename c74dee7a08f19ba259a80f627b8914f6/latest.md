@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-12 选题简报
+# 狗哥数码先锋 · 2026-12-13 选题简报
 
-## 1. 突发！苹果明年将会发布8款iPhone
+## 1. iPhone18标准版3大升级曝光，续航要逆天？
 
-热点首发 / 系统续航 · 无聊搞机 · 阅读 8,124 · 同号中位数的 2.22 倍
+热点首发 / 系统续航 · 果粉之家 · 阅读 19,001 · 同号中位数的 3.00 倍
 
-核心看点　苹果今年不走寻常路，只发布了iPhone18 Pro、iPhone18 Pro Max、iPhone Duo，
+核心看点　iPhone18标准版3大升级曝光，续航要逆天？
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485471&idx=1&sn=8d990a2f375253745cb9d1b19fb23fd7>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=Mzk1NzUwNjQ4MQ%3D%3D&mid=2247693880&idx=1&sn=58997bc4c5601756d10707655b2bc43d>)
 
-## 2. iPhone粘贴弹窗总弹出？看似烦人的提示，其实是iOS一道隐私闸门
+## 2. 512G！降价“神速”高性能手机
 
-常青痛点吐槽 / 选购避坑 · 赛博猫科技 · 阅读 242 · 同号中位数的 0.23 倍
+常青痛点吐槽 / 选购避坑 · 无聊搞机 · 阅读 382 · 同号中位数的 0.13 倍
 
-核心看点　iPhone粘贴弹窗总弹出？看似烦人的提示，其实是iOS一道隐私闸门
+核心看点　2026年的手机厂商日子都不好过，因为闪存的价格暴涨，所以导致手机的价格不断上涨。而且，手机价格上涨的局面还会持续到2027年。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484916&idx=1&sn=8b93a56f935cbb90d6704f5e89c9999e>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485528&idx=1&sn=387f8d83e1b731ead8b7b1dbc6f9f257>)
 
-## 3. iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content
+## 3. 三星S27 Ultra设计超前，iPhone20不用等了
 
-微功能拆解 / 安卓对比 · MacRumors · 阅读量未提供 · 倍率暂无
+微功能拆解 / 安卓对比 · 无聊搞机 · 阅读 10,001 · 同号中位数的 3.87 倍
 
-核心看点　The iPhone 21 could feature a privacy area that hides information in the Dynamic Island from people viewing the screen at an angle, a new post f…
+核心看点　三星手机的设计，一直以来还是挺超前的。目前外界比较关注的机型，还得是三星S27 Ultra，因为这款机型将会是三星的旗舰机型，也可以称得上和iPhone进行抗衡的安卓手机。
 
-[原始链接](<https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485500&idx=3&sn=0ab491c273e709f5ce30675e38522edd>)
 
-## 4. 卧槽，明年真有 iPhone 19 Pro？
+## 4. iPhone 18，来了！
 
-热点首发 / 系统续航 · 果粉俱乐部 · 阅读 10,001 · 同号中位数的 12.52 倍
+热点首发 / 系统续航 · 果粉俱乐部 · 阅读 16,001 · 同号中位数的 18.96 倍
 
-核心看点　卧槽，明年真有 iPhone 19 Pro？
+核心看点　iPhone 18，来了！
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776143&idx=1&sn=521283c7d678dce9f5e1acd844794504>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776089&idx=1&sn=7deb6cc4bfe21c6054939fa35f869f06>)
 
-## 5. iPhone18标准版和Air2怎么选？差价、手感、影像差距一次性理清
+## 5. AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon
 
-常青痛点吐槽 / 选购避坑 · 橙橙橙数码 · 阅读 184 · 同号中位数的 1.51 倍
+常青痛点吐槽 / 选购避坑 · MacRumors · 阅读量未提供 · 倍率暂无
 
-核心看点　明年的春天会有一款新的 iPhone 发布出来，并且已经有很多人对它产生了怀疑了。
+核心看点　Apple's AirPods 5 with Wireless Charging Case have dropped to a new all-time low price on Amazon today, available for $104.00, down from $149.00…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247485961&idx=1&sn=4ca7ce3d7f859d508ad787d548119707>)
+[原始链接](<https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price/>)
 
-## 6. 小米汽车已经适配 iPhone Duo！
+## 6. 安卓机真跑上 iOS 27 了，快去试试！
 
-微功能拆解 / 安卓对比 · 花果科技 · 阅读 8,084 · 同号中位数的 0.65 倍
+微功能拆解 / 安卓对比 · 哎咆科技 · 阅读 17,001 · 同号中位数的 1.70 倍
 
-核心看点　体验很不错
+核心看点　就，离谱。安卓手机上，跑起了 iOS。不是主题，不是仿的界面，是真真真真的让 iOS 27.2.1 开机了，设置能打开，喇叭声音正常，甚至还能上网。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzIxNjUzMTYwNw%3D%3D&mid=2247690664&idx=2&sn=64b5e1fcf3f0439e13d80411190de33f>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118315&idx=1&sn=dfacaaa5622f1613f7a8d1b0f18d2499>)
 
-## 7. iPhone Duo 单手模式怎么用？开启、关闭及操作方法一次讲清
+## 7. 今年冬天，别的羽绒服品牌都在盼着降温，波司登估计只盼网上的舆论赶紧凉下来。 有媒体发现，天猫、抖音店里的谷爱凌宣传物料都撤了，同款也搜不到。品牌没说解约，只让大家以官方消息为准。可就在 12 月 2 号，她还在给波司登拍广告，前后才隔九天。 这就挺尴尬。旺季就这几个月，代言、拍摄、投放的钱早砸进去了。继续推，怕消费者不买账；直接解约，又等于把事情闹大。以前靠冠军光环撑品牌，现在这张脸还能不能用，就不是波司登自己说了算了。
 
-常青痛点吐槽 / 选购避坑 · 赛博猫科技 · 阅读 119 · 同号中位数的 0.11 倍
+常青痛点吐槽 / 选购避坑 · 果粉堂 · 阅读 6,498 · 同号中位数的 0.88 倍
 
-核心看点　iPhone Duo 单手模式怎么用？开启、关闭及操作方法一次讲清
+核心看点　今年冬天，别的羽绒服品牌都在盼着降温，波司登估计只盼网上的舆论赶紧凉下来。 有媒体发现，天猫、抖音店里的谷爱凌宣传物料都撤了，同款也搜不到。品牌没说解约，只让大家以官方消息为准。可就在 12 月 2 号，她还在给波司登拍广告，前后才隔九天。 这就挺尴尬。旺季就这几个月，代言、拍摄、投放的钱早砸进去了。继续推，怕消费者不买账；直接解约，又等于把事情闹大。以前靠冠军光环撑品牌，现在这张脸还能不能用，就不是波司登自己说了算了。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484902&idx=1&sn=1a5c3c521f955277897aa7d95f3d4b4b>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUyODMxOTk5Mw%3D%3D&mid=2247543248&idx=1&sn=a6883da8427544888059b38b407d6183>)
 
-## 8. iPhone 20 Pro 曝光，就长这样
+## 8. 都2026年了，为什么还有人抱着iPhone 8 Plus不放?
 
-热点首发 / 系统续航 · 果粉俱乐部 · 阅读 16,001 · 同号中位数的 20.03 倍
+热点首发 / 系统续航 · 橙橙橙数码 · 阅读 673 · 同号中位数的 5.45 倍
 
-核心看点　iPhone 20 Pro 曝光，就长这样
+核心看点　逻辑折叠、卫星通讯、端侧大模型等手机行业每年都会打破参数的最高记录，如果不更新换代就显得落伍了。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776108&idx=1&sn=9c87c62fcf3fbca4942ea58a610de783>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247485970&idx=1&sn=92cc169b06497abfa457a7d8f351df85>)

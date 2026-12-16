@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-15 选题简报
+# 狗哥数码先锋 · 2026-12-16 选题简报
 
-## 1. iOS 27.3 更新，AI 全面上线
+## 1. iOS 27.4 更新，动态壁纸来了
 
-热点首发 / 系统续航 · 果粉俱乐部 · 阅读 13,001 · 同号中位数的 14.19 倍
+热点首发 / 系统续航 · 果粉俱乐部 · 阅读 15,001 · 同号中位数的 16.20 倍
 
-核心看点　iOS 27.3 更新，AI 全面上线
+核心看点　iOS 27.4 更新，动态壁纸来了
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776180&idx=1&sn=07988ce5e67a6ab6774d40104a1a4b8e>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776199&idx=1&sn=16a6175c0988dae90e14c22b250a25b0>)
 
-## 2. 发布 8 年还卖一千块：XS Max 凭什么成了二手市场常青树？
+## 2. How to use Apple Music Selfie Sing and record videos on iPhone
 
-常青痛点吐槽 / 选购避坑 · 橙橙橙数码 · 阅读 377 · 同号中位数的 2.20 倍
+常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　在iPhone 18 Pro系列连续九周占据销量榜首的情况下，一款已经八年前发布的老款旗舰机，在二手市场上也出
+核心看点　With Selfie Sing in iOS 27.3, Apple Music lets you record karaoke videos on your iPhone while following the lyrics on the same screen. Here's ho…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247485974&idx=1&sn=865861c8d77ad6de515c31842fc51870>)
+[原始链接](<https://appleinsider.com/inside/apple-music/tips/how-to-use-apple-music-selfie-sing-and-record-videos-on-iphone?utm_source=rss>)
 
-## 3. iOS 27.3 Features: Everything New in iOS 27.3
+## 3. iPhone 20 Pro Could Feature Titanium Camera Plateau
 
 微功能拆解 / 安卓对比 · MacRumors · 阅读量未提供 · 倍率暂无
 
-核心看点　Apple released iOS 27.3, introducing a long list of new features. iOS 27.3 is Apple's second major iOS 27 update, and it brings new capabilities…
+核心看点　Apple is considering a titanium camera plateau for a special-edition version of the "iPhone 20 Pro," in place of an all-glass rear design, accor…
 
-[原始链接](<https://www.macrumors.com/guide/ios-27-3-features/>)
+[原始链接](<https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/>)
 
-## 4. iPhone 17 256GB降到五干档：现在捡漏还是再等等
+## 4. iPhone19 Pro Max如果这样设计，必须加价买一台
 
-热点首发 / 系统续航 · 橙橙橙数码 · 阅读 842 · 同号中位数的 4.91 倍
+热点首发 / 系统续航 · 无聊搞机 · 阅读 6,729 · 同号中位数的 4.66 倍
 
-核心看点　对于iPhone 17来说，在它刚上市的时候有很多人对它的价格表示不满，并且认为它没有达到应有的水平来支撑起这
+核心看点　对于苹果在新的一年里，将会发布多款新机的消息，大家应当十分关注了。目前的爆料信息，苹果将会推出多款新机，其中有曲面屏版本，也会有直屏版本。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247485994&idx=1&sn=869cd149a59d56e8999594d8236ce45f>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485595&idx=3&sn=817067f3a09c81488143c5336fbd7754>)
 
-## 5. Price war: M5 MacBook Air with 24GB RAM, 1TB SSD drops to $1,549
+## 5. iPhone 18 Pro Max物理可变光圈怎么用？夜景开大，风光收小，三档设置一次讲清
 
-常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 赛博猫科技 · 阅读 175 · 同号中位数的 0.17 倍
 
-核心看点　Save $250 on Apple's upgraded 13-inch MacBook Air M5 that's equipped with 24GB of RAM and 1TB of storage. A price war has slashed $250 off upgra…
+核心看点　iPhone 18 Pro Max物理可变光圈怎么用？夜景开大，风光收小，三档设置一次讲清
 
-[原始链接](<https://appleinsider.com/articles/26/12/14/price-war-m5-macbook-air-with-24gb-ram-1tb-ssd-drops-to-1549?utm_source=rss>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484929&idx=1&sn=c5a1c6aa4678d7d1b06ba53529c1b879>)
 
-## 6. iOS 27.3 gives Shortcuts app these new and improved features
+## 6. Apple Music’s latest feature in iOS 27.3 requires newer iPhone model
 
 微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　Apple released iOS 27.3 today for all users, and the update introduces a handful of new and improved features for the Shortcuts app. Here are th…
+核心看点　iOS 27.3 launched this week with a pair of Apple Music upgrades, including the new Selfie Sing feature. But as Apple notes in a press release to…
 
-[原始链接](<https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/>)
+[原始链接](<https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/>)
 
-## 7. Ex-Apple Towson employees prepare to open their own repair store
+## 7. 我就说这糖怎么没味…
 
-常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 果粉之家 · 阅读 1,267 · 同号中位数的 0.09 倍
 
-核心看点　Former Apple employees who worked at the now-closed unionized Towsons Apple Store are preparing to get back to work, by opening a tech repair co…
+核心看点　苹果不倒，果粉之家陪你到老！
 
-[原始链接](<https://appleinsider.com/articles/26/12/13/ex-apple-towson-employees-prepare-to-open-their-own-repair-store?utm_source=rss>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=Mzk1NzUwNjQ4MQ%3D%3D&mid=2247693934&idx=3&sn=4128ab92630f8f6fd50831161bc664db>)
 
-## 8. 苹果中国宣布，iPhone Duo 全面开启现货提供!
+## 8. 苹果推送iOS 27.3更新，国行Apple智能正式落地。首批包含实时翻译、写作工具、视觉智能、照片消除、知识问答等实用功能，支持机型： iPhone15Pro 及以上机型机型，搭载A17 Pro及后续芯片的iPad mini、搭载M1及后续芯片的iPad和Mac，以及搭载A18 Pro芯片的MacBook Neo。
 
-热点首发 / 系统续航 · 橙橙橙数码 · 阅读 680 · 同号中位数的 3.97 倍
+热点首发 / 系统续航 · 果粉之家 · 阅读 36,001 · 同号中位数的 3.52 倍
 
-核心看点　近几年来折叠屏不断叫嚣着要普及，但是高端旗舰仍然摆脱不了一机难求的局面。
+核心看点　苹果推送iOS 27.3更新，国行Apple智能正式落地。首批包含实时翻译、写作工具、视觉智能、照片消除、知识问答等实用功能，支持机型： iPhone15Pro 及以上机型机型，搭载A17 Pro及后续芯片的iPad mini、搭载M1及后续芯片的iPad和Mac，以及搭载A18 Pro芯片的MacBook Neo。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247486003&idx=1&sn=c238e724d33242f0dd851013acf128f6>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=Mzk1NzUwNjQ4MQ%3D%3D&mid=2247693923&idx=1&sn=ada032e2b506608511737a1658b0c184>)

@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-19 选题简报
+# 狗哥数码先锋 · 2026-12-20 选题简报
 
-## 1. iPhone 18 机模曝光，新外观绝了
+## 1. 苹果宣布重要变化，这些配件可以自行更换电池了
 
-热点首发 / 系统续航 · 果粉俱乐部 · 阅读 3,357 · 同号中位数的 3.53 倍
+热点首发 / 系统续航 · 橙橙橙数码 · 阅读 3,918 · 同号中位数的 16.32 倍
 
-核心看点　iPhone 18 机模曝光，新外观绝了
+核心看点　使用了苹果妙控键鼠之后的人基本上都会遇到这样一个问题：用了三四年的电池已经很弱了，官方不能单独更换电池，想要继
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776255&idx=1&sn=bdf1e1c54b58b0dd84fd770425413642>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247486015&idx=1&sn=56fb049acc47585cd4666912c8aa73e1>)
 
-## 2. iCloud storage on iPhone explained: How to free storage in iOS 27
+## 2. iPhone18 Pro全系突然降价，这价格真的疯了
 
-常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · 无聊搞机 · 阅读 17,001 · 同号中位数的 9.22 倍
 
-核心看点　When a higher-capacity iPhone is out of your budget, using iCloud for photos, files, and backups can make a lower-capacity model a better buy. H…
+核心看点　苹果今年只发布了iPhone18 Pro、iPhone18 Pro Max、iPhone Duo三款新机，没有
 
-[原始链接](<https://appleinsider.com/inside/ios-27/tips/icloud-storage-on-iphone-explained-how-to-free-storage-in-ios-27?utm_source=rss>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485762&idx=2&sn=c68d8f1bfcdfd56200430a8c00c9ea86>)
 
-## 3. 摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起
+## 3. ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch
 
-微功能拆解 / 安卓对比 · IT之家 · 阅读量未提供 · 倍率暂无
+微功能拆解 / 安卓对比 · MacRumors · 阅读量未提供 · 倍率暂无
 
-核心看点　IT之家 12 月 19 日消息，摩米士现已在京东上架 Passport 磁吸移动电源，相应产品尺寸专为苹果 iPhone Duo 设计，可以吸附在机型背面。 京东摩米士 Passport 移动电源 373 元起直达链接 其中，5000mAh 版本支持 20W 有线输出和 15W 无线输…
+核心看点　OpenAI on Thursday announced it has added three new features to its always-on AI assistant ChatGPT Dot on the iPhone, Mac, and Apple Watch. Firs…
 
-[原始链接](<https://www.ithome.com/1/044/504.htm>)
+[原始链接](<https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/>)
 
-## 4. iPhone Air 2 即将发布，售价非常夸张！
+## 4. 扛不住了，iPhone18Pro 512GB大内存大跌1600元
 
-热点首发 / 系统续航 · 果粉堂 · 阅读 26,001 · 同号中位数的 3.50 倍
+热点首发 / 系统续航 · 橙橙橙数码 · 阅读 592 · 同号中位数的 2.47 倍
 
-核心看点　iPhone Air 2 即将发布，售价非常夸张！
+核心看点　今年九月份发布的iPhone 18 Pro系列，在市场上只销售了几个月的时间之后就出现了全线降价的情况，并且在
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUyODMxOTk5Mw%3D%3D&mid=2247543312&idx=1&sn=48e3fc05efb5fdd6ca4bb8c91581344a>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247486009&idx=1&sn=40c2c55bba8ff58eb3a995dbe93e8a47>)
 
-## 5. Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad
+## 5. OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs
 
-常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · MacRumors · 阅读量未提供 · 倍率暂无
 
-核心看点　If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all n…
+核心看点　Repair site iFixit today took apart the OLED iPad mini to see how it differs from prior ‌iPad mini‌ models. Aside from an all-new ‌OLED‌ display…
 
-[原始链接](<https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/>)
+[原始链接](<https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/>)
 
-## 6. iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more
+## 6. iOS 27.3 adds new features in six iPhone apps, details here
 
 微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　iOS 27.4 debuted this week in beta with a handful of new features, but leaker pdfu has uncovered several other changes in the works as revealed…
+核心看点　iOS 27.3 is a big update for new iPhone features, including additions that span six built-in Apple apps. Here’s what’s new. more…
 
-[原始链接](<https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/>)
+[原始链接](<https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/>)
 
-## 7. How to unlock dark mode in three popular iPhone apps
+## 7. Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告
 
-常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · IT之家 · 阅读量未提供 · 倍率暂无
 
-核心看点　If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has suppo…
+核心看点　IT之家 12 月 20 日消息，据外媒 Axios 昨天报道，Meta 宣布为 Muse 智能体推出“兴趣”（Interests）连接器，允许 Muse 向 Facebook 和 Instagram 分享用户的兴趣和购物偏好摘要，用于精准投放广告。 IT之家从原报道获悉，现有 Muse…
 
-[原始链接](<https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/>)
+[原始链接](<https://www.ithome.com/1/044/796.htm>)
 
-## 8. 三星S28 Ultra突然曝光，这设计太超前了
+## 8. iPhone 20 Pro Max，史上最贵直板！
 
-热点首发 / 系统续航 · 无聊搞机 · 阅读 19,001 · 同号中位数的 10.73 倍
+热点首发 / 系统续航 · 果粉堂 · 阅读 42,001 · 同号中位数的 5.64 倍
 
-核心看点　三星S27 Ultra还没正式发布，外媒又开始曝光三星S28 Ultra的渲染猜想图了。
+核心看点　据最新韩媒和国内数码大佬双重爆料，苹果这次直接换了玩法，彻底打破多年双 iPhone Pro 机型的更新规则，
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485694&idx=3&sn=779140cfb4874e0dbb1048b672650882>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUyODMxOTk5Mw%3D%3D&mid=2247543297&idx=1&sn=e2153373f08f6377725595a29a0411ce>)

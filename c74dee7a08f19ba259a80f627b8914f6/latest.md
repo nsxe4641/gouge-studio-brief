@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-21 选题简报
+# 狗哥数码先锋 · 2026-12-22 选题简报
 
-## 1. Halide developer weighs in on whether the iPhone Duo cameras are good enough
-
-热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
-
-核心看点　One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. You’d expect the…
-
-[原始链接](<https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/>)
-
-## 2. Motorola Razr Flex gets US release date &amp; price, specs, and iPhone Duo comparison \[Gallery\]
-
-常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
-
-核心看点　Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…
-
-[原始链接](<https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/>)
-
-## 3. 适配苹果 iPhone Duo 机型：米哈游《崩坏：星穹铁道》4.8 版本开启预下载
-
-微功能拆解 / 安卓对比 · IT之家 · 阅读量未提供 · 倍率暂无
-
-核心看点　IT之家 12 月 21 日消息，米哈游今天在米游社宣布，《崩坏：星穹铁道》游戏 4.8 版本现已开启预下载，玩家可提前下载部分资源，在版本更新维护结束后可更快进入游戏。 据介绍，《崩坏：星穹铁道》将在 12 月 23 日 06:00 进行版本更新维护，预计需要 5 小时，维护完成后将更…
-
-[原始链接](<https://www.ithome.com/1/045/189.htm>)
-
-## 4. ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch
+## 1. iPhone 18 camera changes intended to cut costs, says leaker
 
 热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　OpenAI is bringing live video and screen sharing to GPT-Live on iPhone. With today’s ChatGPT Voice update, ChatGPT can follow along with what’s…
+核心看点　Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protru…
 
-[原始链接](<https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/>)
+[原始链接](<https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/>)
 
-## 5. 三星移动业务新掌门崔元俊谈换机周期延长：要让老用户期待下一代 Galaxy 手机
+## 2. How to hide the Mac menu bar icon Apple won't let you turn off
 
-常青痛点吐槽 / 选购避坑 · IT之家 · 阅读量未提供 · 倍率暂无
+常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　IT之家 12 月 21 日消息，据科技媒体 Android Authority 今天报道，三星 MX（移动体验）部门新负责人崔元俊近日向员工发出内部信，称如今智能手机的性能已经足够强大，消费者买一部手机通常会用三年或更长时间。因此每当厂商出新款时人们都会问，新机与自己手里已有的究竟有何…
+核心看点　You can hide the persistent privacy indicator in macOS 27.3 for apps you trust and keep it for unfamiliar ones. Here's how to get it done withou…
 
-[原始链接](<https://www.ithome.com/1/045/262.htm>)
+[原始链接](<https://appleinsider.com/articles/26/12/22/how-to-hide-the-mac-menu-bar-icon-apple-wont-let-you-turn-off?utm_source=rss>)
 
-## 6. Apple plans to open up three iPhone features to third-party smartwatches in Japan
+## 3. Google releases Antigravity app on Android and iPhone
 
 微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to t…
+核心看点　Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…
 
-[原始链接](<https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/>)
+[原始链接](<https://9to5google.com/2026/12/21/google-antigravity-android-iphone/>)
 
-## 7. Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more
+## 4. iOS 27.3.1 could launch soon as next iPhone update
+
+热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
+
+核心看点　Apple shipped iOS 27.3 to all users earlier this week, but a bug fix iOS 27.3.1 update could be on the way soon too. more…
+
+[原始链接](<https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/>)
+
+## 5. Save $180 on Apple's 11-inch M4 iPad Air with an exclusive $569 deal
+
+常青痛点吐槽 / 选购避坑 · AppleInsider · 阅读量未提供 · 倍率暂无
+
+核心看点　B&amp;H just knocked the 11-inch M4 iPad Air down to $569, undercutting Amazon by $30. M4 iPad Air Update: The offer has been extended to Dec. 23. T…
+
+[原始链接](<https://appleinsider.com/articles/26/12/17/save-180-on-apples-11-inch-m4-ipad-air-with-an-exclusive-569-deal?utm_source=rss>)
+
+## 6. iOS 27’s Find My app adds convenient feature I’ve long wished for
+
+微功能拆解 / 安卓对比 · 9to5Mac · 阅读量未提供 · 倍率暂无
+
+核心看点　iOS 27 is packed with new features, including several for the Find My app. One upgrade to Find My—custom sharing durations—grants a feature requ…
+
+[原始链接](<https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/>)
+
+## 7. How to use Claude to check for redundant Mac apps and login items
 
 常青痛点吐槽 / 选购避坑 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　Some folks are still seeing the AirPods Pro 3 listing at $100 off shipping in time for Christmas, alongside AirPods 5 at the $89 all-time low an…
+核心看点　I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were so…
 
-[原始链接](<https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/>)
+[原始链接](<https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/>)
 
-## 8. 三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能
+## 8. iOS 27.4: New features, release date, more
 
-热点首发 / 系统续航 · IT之家 · 阅读量未提供 · 倍率暂无
+热点首发 / 系统续航 · 9to5Mac · 阅读量未提供 · 倍率暂无
 
-核心看点　IT之家 12 月 21 日消息，三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务处理、隐私安全、三星健康、Bixby 及辅助功能等多项改进。 盖乐世 AI 方面，更新新增专属直拍功能，可自动跟随视频中选择的人物，并…
+核心看点　iOS 27.4 is now available for developers and public beta users. The update includes several notable new features for iPhone users, including a n…
 
-[原始链接](<https://www.ithome.com/1/045/195.htm>)
+[原始链接](<https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/>)

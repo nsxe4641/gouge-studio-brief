@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2026-12-30 选题简报
+# 狗哥数码先锋 · 2026-12-31 选题简报
 
-## 1. iOS 27.4「史诗级」更新，界面大改
+## 1. iOS 27.4Beta 1v2更新体验：对比首个版本，续航、信号、流畅度有变化吗？
 
-01 强时效决策 · 果粉俱乐部 · 阅读 24,001 · 同号中位数的 27.26 倍
+01 强时效决策 · 赛博猫科技 · 阅读 1,023 · 同号中位数的 1.80 倍
 
-核心看点　iOS 27.4「史诗级」更新，界面大改
+核心看点　iOS 27.4Beta 1v2更新体验：对比首个版本，续航、信号、流畅度有变化吗？
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776412&idx=1&sn=978807576476e91ceaa71d07897ada21>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484959&idx=1&sn=4a8040aa115447a1ceb85d18cc79bb1e>)
 
-## 2. Bizarre AirPods Pro 3 bug may be stealing your iPhone storage
+## 2. AirPods Pro 3 firmware issue could be filling up your iPhone's storage
 
-02 常青痛点 · 9to5Mac · 阅读量未提供 · 倍率暂无
+02 常青痛点 · AppleInsider · 阅读量未提供 · 倍率暂无
 
-核心看点　A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be i…
+核心看点　A bug relating to the firmware for the AirPods Pro 3 is causing problems for some iPhone users, with storage gradually being consumed by copies…
 
-[原始链接](<https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/>)
+[原始链接](<https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage?utm_source=rss>)
 
-## 3. 新iPhone终于定了，最快3月1日发布
+## 3. 越看越喜欢iPhone 16 Pro，苹果曾经的设计如今反而成了稀缺品
 
-01 强时效决策 · 无聊搞机 · 阅读 11,001 · 同号中位数的 3.94 倍
+01 强时效决策 · 橙橙橙数码 · 阅读 1,416 · 同号中位数的 9.97 倍
 
-核心看点　时间马上就要到2027年了，不少手机厂商已经开始准备1月份的新机发布了。对于苹果而言，每年的重头戏原本都是在9月。
+核心看点　已经发布了两年之久的iPhone 16 Pro，在现在的手机市场上也成为了设计稀有品之一。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247486032&idx=2&sn=d81a9add100833c1647553fccffaed2b>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247486033&idx=1&sn=f19d38fc77f14307e9e6b98897510cb5>)
 
-## 4. iOS 27.3.1正式版稳定使用几天，续航、发热、信号对比27.3真实反馈来了
+## 4. 微信支付宝更新，超实用
 
-01 强时效决策 · 赛博猫科技 · 阅读 1,855 · 同号中位数的 2.64 倍
+01 强时效决策 · 果粉俱乐部 · 阅读 3,310 · 同号中位数的 3.76 倍
 
-核心看点　iOS 27.3.1正式版稳定使用几天，续航、发热、信号对比27.3真实反馈来了
+核心看点　微信支付宝更新，超实用
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MTI5NDk5Nw%3D%3D&mid=2247484965&idx=1&sn=6ba520116acb5c188bb853ee22be7b7b>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776390&idx=2&sn=d97c16f9f84bcaca5a09b3a7c0b2f51d>)
 
-## 5. 1月即将发布的3款阔屏新机
+## 5. 新 iPhone 定了，3 月 1 日见？
 
-01 强时效决策 · 无聊搞机 · 阅读 29,001 · 同号中位数的 10.38 倍
+01 强时效决策 · 果粉俱乐部 · 阅读 25,001 · 同号中位数的 28.39 倍
 
-核心看点　华为的华为Pura X View、华为Pura X，分别带火了阔直屏手机、阔折叠屏手机。
+核心看点　新 iPhone 定了，3 月 1 日见？
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247486032&idx=1&sn=6c4952ae6de6cb7020961526e253ed79>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776390&idx=1&sn=9c70ca05d0e8e3211515283defae4ed9>)
 
-## 6. iPhone 发布会定了，3 月 11 号三机齐发！
+## 6. 开倒车！iPhone 18 屏幕降级成 14 同款...
 
-01 强时效决策 · 哎咆科技 · 阅读 63,001 · 同号中位数的 4.85 倍
+01 强时效决策 · 哎咆科技 · 阅读 55,001 · 同号中位数的 4.23 倍
 
-核心看点　社交平台 X 上一个叫 @earlyappleleaks 的账号发帖，说 iPhone 18 将在 2027
+核心看点　明年年初将要发布的 iPhone 18，如果苹果想要保持不涨价，还要维持当前的利润，那就只能从别的地方抠，你猜
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118615&idx=1&sn=2cf444769a6a737cad47b1306140fa1d>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118637&idx=1&sn=e61c24b5c6c5af85735ce2339d664378>)
 
-## 7. 新iPhone即将发布：预计3月12日开售
+## 7. 老iPhone12续航崩了，换电池是最优解吗
 
-01 强时效决策 · 搞机者 · 阅读 23,001 · 同号中位数的 2.70 倍
+01 强时效决策 · 橙橙橙数码 · 阅读 136 · 同号中位数的 0.93 倍
 
-核心看点　2026年马上就要结束了，这也就意味着距离苹果下一批新iPhone的发布时间越来越近了。
+核心看点　使用五六年以上的老机器一整天要充两次甚至更多才正常的情况很多，有些人的手里还带着一个便携式电源来充电。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzA5MDQ5NDc1OQ%3D%3D&mid=2650908176&idx=2&sn=d1be6c1cd33f06e6c36603372b414771>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzY5MjI5ODAzOA%3D%3D&mid=2247486054&idx=1&sn=9948119ca2c10b85b6328bb044da8c34>)
 
-## 8. iPhone 18 发布时间确定！3月1日见
+## 8. iPhone 20 Pro 四曲面外观确认，实拍来了
 
-01 强时效决策 · 果粉堂 · 阅读 18,001 · 同号中位数的 2.65 倍
+01 强时效决策 · 哎咆科技 · 阅读 20,001 · 同号中位数的 1.54 倍
 
-核心看点　据彭博社最新消息透露，iPhone 18 和 18e 极有可能将会在明年 3 月 1 号发布，并且在 3 月
+核心看点　爆料博主Ice Universe放出据称来自富士康的iPhone 20 Pro四曲面盖板玻璃谍照。 该机型预计2027年发布，四曲面玻璃四边弯曲，追求近乎无边框视觉效果。 传闻苹果将推出四款Pro版本，仅两款高端机型搭载该四曲面设计，另外两款沿用iPhone18 Pro现有外观。 高端版…
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUyODMxOTk5Mw%3D%3D&mid=2247543401&idx=1&sn=fb1c9b0cdcec388c647bc3362fbd7bf2>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118574&idx=1&sn=87ff5379e29d573db2db1cc2280d9759>)

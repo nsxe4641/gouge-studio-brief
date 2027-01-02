@@ -1,65 +1,65 @@
-# 狗哥数码先锋 · 2027-01-01 选题简报
+# 狗哥数码先锋 · 2027-01-02 选题简报
 
-## 1. 苹果即将发布 iOS 27.4 新系统！
+## 1. iPhone18 Pro暴跌1250元，这价格彻底崩了
 
-01 强时效决策 · 果粉黑科技 · 阅读 10,001 · 同号中位数的 0.59 倍
+01 强时效决策 · 无聊搞机 · 阅读 1,511 · 同号中位数的 0.37 倍
 
-核心看点　苹果即将发布 iOS 27.4 新系统！
+核心看点　2027年1月1日开始，手机圈的大事件发生了，几乎所有的手机厂商都参与价格战了。
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzI3OTU1ODg5NA%3D%3D&mid=2247559971&idx=1&sn=78ba59453b80fe4fab112c3b57b8876e>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247486269&idx=2&sn=d4e38178f8505de84fd3b45203d1a18d>)
 
-## 2. iCloud+ has new perk in iOS 27 if you pay for more storage
+## 2. 恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施
 
-02 常青痛点 · 9to5Mac · 阅读量未提供 · 倍率暂无
+02 常青痛点 · IT之家 · 阅读量未提供 · 倍率暂无
 
-核心看点　The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27,…
+核心看点　IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施，要求回收经营者清除二手电子产品中的用户数据，并在再次销售前验证清除效果。 据标准起草人之一、中国电子技术标…
 
-[原始链接](<https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/>)
+[原始链接](<https://www.ithome.com/1/050/958.htm>)
 
-## 3. 罕见！大量国产手机集体大降价，直降千元！
-
-01 强时效决策 · 果粉堂 · 阅读 2,125 · 同号中位数的 0.30 倍
-
-核心看点　罕见！大量国产手机集体大降价，直降千元！
-
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUyODMxOTk5Mw%3D%3D&mid=2247543437&idx=1&sn=e52c46c03eb2ef17571b012935494654>)
-
-## 4. iPhone 18，今年最后一曝
-
-01 强时效决策 · 果粉俱乐部 · 阅读 5,732 · 同号中位数的 6.51 倍
-
-核心看点　iPhone 18，今年最后一曝
-
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MjM5NTk4NzUyMg%3D%3D&mid=2654776459&idx=1&sn=6a1316e25e97784190ef7e9c85e11fb0>)
-
-## 5. iPhone 18e expected to finally get Camera Control
-
-02 常青痛点 · AppleInsider · 阅读量未提供 · 倍率暂无
-
-核心看点　The iPhone 18e will be very similar to the iPhone 18 in design, with the budget-focused model expected to include Camera Control. Camera Control…
-
-[原始链接](<https://appleinsider.com/articles/26/12/29/iphone-18e-expected-to-finally-get-camera-control?utm_source=rss>)
-
-## 6. 苹果 iOS 27.4 全新灵动岛体验
+## 3. 苹果 iOS 27.4 引入全新 UI
 
 01 强时效决策 · iOS27之家 · 阅读 42,001 · 同号中位数的 3.23 倍
 
-核心看点　苹果 iOS 27.4 全新灵动岛体验
+核心看点　苹果 iOS 27.4 引入全新 UI
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzI3MDY0OTI2MA%3D%3D&mid=2247498957&idx=1&sn=5762564d96ad9f9beff887e9f588ee54>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzI3MDY0OTI2MA%3D%3D&mid=2247499003&idx=1&sn=4dd40e65a9518b73fdedea5b9004a5a8>)
 
-## 7. 流弊，已支持iOS17.4-27，iPhone无限安装iPA！最简单的"上架ID签"，永不过期，5G续签
+## 4. AirPods 会窃取 iPhone 储存130GB，离谱！
 
-01 强时效决策 · IOS福利社 · 阅读 23,001 · 同号中位数的 4.85 倍
+01 强时效决策 · 哎咆科技 · 阅读 22,001 · 同号中位数的 1.91 倍
 
-核心看点　流弊，已支持iOS17.4-27，iPhone无限安装iPA！最简单的"上架ID签"，永不过期，5G续签
+核心看点　如果你有 AirPods Pro 3 的话，建议你看一下自己的 iPhone 储存空间，特别是「系统数据」那一
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUzNzk3MDQxNA%3D%3D&mid=2247623933&idx=1&sn=d6aa9008064bf1beb9482c0820145ef6>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzAwNDIzMDQyNw%3D%3D&mid=2673118647&idx=1&sn=d75dc28104d8d3c1099e79c5ac08033c>)
 
-## 8. 苹果马上发布的新iPhone，外观把我看懵了
+## 5. iPhone18又变了：1月1日，全新曝光
 
-01 强时效决策 · 无聊搞机 · 阅读 489 · 同号中位数的 0.13 倍
+01 强时效决策 · 搞机者 · 阅读 34,001 · 同号中位数的 3.09 倍
 
-核心看点　时间过得真快，马上就要到2027年了。各大厂商都已经开始安排2027年新机的发布了，比如1月5日即将发布的华为nova17 View。
+核心看点　还记得被苹果公司起诉的“iOS26泄密”博主Jon Prosser吗？
 
-[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247485933&idx=2&sn=c1f213c27d95212628426cdcc10c0550>)
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzA5MDQ5NDc1OQ%3D%3D&mid=2650908402&idx=1&sn=49b32c59eac1c309d204220530816883>)
+
+## 6. mophie 为苹果 iPhone 18 Pro 推出防摔背夹电池壳：3800mAh 容量、集成支架设计
+
+01 强时效决策 · IT之家 · 阅读量未提供 · 倍率暂无
+
+核心看点　IT之家 1 月 2 日消息，mophie 现已在海外为苹果 iPhone 18 Pro / Max 推出一款 Juice Pack Extreme 背夹电池手机壳，该产品将移动电源、手机防护及折叠支架等功能集于一体，内置 3800mAh 电池，定价为 99.95 美元（IT之家注：现汇…
+
+[原始链接](<https://www.ithome.com/1/050/941.htm>)
+
+## 7. 确定！巨魔3支持 iOS 26.7.1，支持所有设备！
+
+01 强时效决策 · IOS福利社 · 阅读 11,001 · 同号中位数的 2.32 倍
+
+核心看点　确定！巨魔3支持 iOS 26.7.1，支持所有设备！
+
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzUzNzk3MDQxNA%3D%3D&mid=2247623995&idx=1&sn=e9a55835f663548d3d9f3989a6bb1e1f>)
+
+## 8. 1月率先降价的4款新机
+
+01 强时效决策 · 无聊搞机 · 阅读 620 · 同号中位数的 0.15 倍
+
+核心看点　时间已经来到了2027年的1月，手机厂商之间的竞争变得更激烈了。以往都是168或者双十一的时候，各大手机厂商之间才会进行优惠和促销。
+
+[原始链接](<https://mp.weixin.qq.com/s?__biz=MzYzMzkwNjc2Ng%3D%3D&mid=2247486269&idx=1&sn=04f85771f7d4e5faf341a122ba962de8>)
